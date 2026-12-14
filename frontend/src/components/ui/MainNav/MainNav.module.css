@@ -1,0 +1,118 @@
+.navContainer {
+  /* background-color: var(--surface-rail); */
+  /* z-index: var(--z-drawer); */
+}
+
+.menuList {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  padding: var(--space-s);
+}
+
+.menuItem {
+  min-width: 4rem;
+}
+
+.linkGroup,
+.logoutButton {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  --btn-direction: column;
+  align-items: center;
+  flex: 1;
+  padding: var(--space-xs);
+  gap: var(--space-xs);
+  --btn-gap: var(--space-xs);
+  border-radius: var(--space-s);
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+/* Active and selected color definitions */
+.linkGroup {
+  background-color: var(--btn-bg, transparent);
+}
+
+@media (hover: hover) {
+  .linkGroup:where(:hover) {
+    background-color: var(--btn-bg-hover, var(--bg-button-hover));
+  }
+}
+
+.linkGroup:where(:active) {
+  background-color: var(--btn-bg-active, var(--bg-button-active));
+}
+
+.linkGroup:global(.active) {
+  --btn-bg: var(--action-tint);
+  --btn-bg-hover: var(--action-tint);
+  --btn-bg-active: var(--action-tint-strong);
+  color: var(--action-active-text);
+}
+
+.linkGroup::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: var(--space-xs);
+  right: var(--space-xs);
+  height: 2px;
+  background-color: var(--action-border);
+  opacity: 0;
+  transform: scaleX(0.4);
+  transition:
+    opacity 150ms ease,
+    transform 350ms ease;
+}
+
+.linkGroup:global(.active)::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.linkIcon {
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1 / 1;
+  flex-shrink: 0;
+}
+
+.linkText {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .navContainer {
+    height: 100%;
+  }
+
+  .menuList {
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: var(--space-s);
+    gap: var(--space-m);
+  }
+
+  .menuItem {
+    width: 100%;
+  }
+
+  .logoutButton {
+    --btn-justify-content: flex-start;
+    --btn-direction: row;
+    --btn-gap: var(--space-m);
+  }
+
+  .linkGroup {
+    flex-direction: row;
+    gap: var(--space-m);
+  }
+
+  .linkText {
+    display: unset;
+  }
+}

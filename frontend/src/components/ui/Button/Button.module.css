@@ -1,0 +1,38 @@
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+}
+
+.contentSlot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: var(--btn-justify-content, inherit);
+  width: 100%;
+  flex-direction: var(--btn-direction, row);
+  gap: var(--btn-gap, var(--space-s));
+}
+
+/* Explicit direction variants */
+.row {
+  flex-direction: row;
+}
+
+.rowReverse {
+  flex-direction: row-reverse;
+}
+
+.column {
+  flex-direction: column;
+}
+
+.spinnerSlot {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}

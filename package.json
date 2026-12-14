@@ -1,0 +1,29 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "My personal portfolio website, includes an overview of my recent projects, skills, and contact information.",
+  "main": "index.js",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GGihan/portfolio.git"
+  },
+  "keywords": [],
+  "author": "GGihan",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/GGihan/portfolio/issues"
+  },
+  "homepage": "https://github.com/GGihan/portfolio#readme",
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

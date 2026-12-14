@@ -1,0 +1,36 @@
+.header {
+  grid-area: header;
+  background-color: var(--bg-layout);
+  border-bottom: 1px solid var(--border-default);
+  z-index: var(--z-sticky);
+  box-shadow: var(--shadow-s);
+}
+
+.main {
+  grid-area: main;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-y: auto;
+  padding-inline: 0;
+}
+
+.header,
+.main {
+}
+
+.appShell {
+  display: grid;
+  height: 100dvh;
+  grid-template-columns: 1fr;
+  grid-template-rows: 80px 1fr;
+  grid-template-areas:
+    'header'
+    'main';
+}
+
+@media (min-width: 1024px) {
+  .main {
+    padding-inline: var(--space-l);
+  }
+}
