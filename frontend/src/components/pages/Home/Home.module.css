@@ -1,42 +1,32 @@
 .homeContainer {
   flex: 1;
   width: 100%;
-  max-width: 800px;
-  gap: var(--space-l);
-  padding: var(--space-l) 0;
-  padding-inline: 0;
+  align-items: center;
+  gap: var(--space-xxxl);
   background-color: var(--bg-page);
 }
 
-.postList {
-  gap: var(--space-xxl);
-}
-
-.emptyText {
-  padding: var(--space-m);
-}
-
-.loadMoreButton {
-  align-self: center;
+.aboutSection {
   width: 100%;
-  max-width: 96%;
-  border-radius: var(--space-sm);
-  border: 1px solid var(--border-default);
+  justify-content: center;
+  background: linear-gradient(
+    180deg,
+    var(--sage-200) 0%,
+    var(--sage-100) 55%,
+    var(--bg-page) 100%
+  );
 }
 
-.linkButton {
-  font-weight: 600;
-  color: var(--action-active-text);
+.test {
+  height: 600px;
+  width: 100%;
+  max-width: 1024px;
+  padding-inline: var(--space-m);
+  /* border: 1px solid black; */
 }
 
-@media (hover: hover) {
-  .linkButton:hover {
-    text-decoration: underline;
-  }
-}
-
-@media (min-width: 600px) {
-  .homeContainer {
-    padding-inline: 24px;
+@media (min-width: 1024px) {
+  .test {
+    padding-inline: var(--space-l);
   }
 }

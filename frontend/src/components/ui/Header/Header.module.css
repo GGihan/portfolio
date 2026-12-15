@@ -1,0 +1,32 @@
+.headerContainer {
+  align-items: center;
+  justify-content: center;
+  background-color: color-mix(in srgb, var(--bg-layout) 85%, transparent);
+  border-bottom: 1px solid var(--border-default);
+  box-shadow: var(--shadow-s);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+.content {
+  width: 100%;
+  max-width: 1024px;
+  padding-inline: var(--space-m);
+}
+
+.title {
+  font-weight: bold;
+  font-size: var(--space-xl);
+  font-family: var(--font-brand);
+}
+
+@media (min-width: 1024px) {
+  .content {
+    padding-inline: var(--space-l);
+  }
+
+  .title {
+    font-weight: bold;
+    font-size: 2.75rem;
+  }
+}

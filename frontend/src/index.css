@@ -9,16 +9,27 @@
   font-display: swap;
 }
 
-/* @font-face {
-  font-family: 'Fraunces';
-  src: url('/assets/fonts/Fraunces-Variable-Regular.woff2') format('woff2');
+@font-face {
+  font-family: 'Newsreader';
+  src: url('/assets/fonts/Newsreader-Variable-Regular.woff2') format('woff2');
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 200 800;
   font-display: swap;
   /* size-adjust: 110%; */
-/* adjustment for font vertical allignment */
-/* ascent-override: 95%; */
-/* } */
+  /* adjustment for font vertical allignment */
+  ascent-override: 100%;
+}
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('/assets/fonts/Newsreader-Variable-Italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  /* size-adjust: 110%; */
+  /* adjustment for font vertical allignment */
+  /* ascent-override: 95%; */
+}
 
 :root {
   /* Sizes */
@@ -29,12 +40,13 @@
   --space-ml: 1.25rem;
   --space-l: 1.5rem;
   --space-xl: 2rem;
-  --space-xxl: 4rem;
+  --space-xxl: 3rem;
+  --space-xxxl: 4rem;
   /* Fonts */
   --font-fallbacks:
     system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
     Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-  --font-brand: 'Fraunces', var(--font-fallbacks);
+  --font-brand: 'Newsreader', var(--font-fallbacks);
   --font-ui: 'Inter', var(--font-fallbacks);
   /* Colors */
   --color-white: #ffffff;
@@ -70,18 +82,21 @@
   --green-600: #16a34a;
 
   /* Styles */
-  /* Brand: Terracotta */
-  --terracotta-50: #fdf6f3;
-  --terracotta-100: #faebe5;
-  --terracotta-200: #f5d4c8;
-  --terracotta-300: #edb4a2;
-  --terracotta-400: #e58f74;
-  --terracotta-500: #de6e4b;
-  --terracotta-600: #c24e2b;
-  --terracotta-700: #a74123;
-  --terracotta-800: #88361f;
-  --terracotta-900: #702f1d;
-  --terracotta-950: #3d160c;
+  /* Brand: Sage Green */
+  --sage-50: #f3f7f4;
+  --sage-100: #e2ece5;
+  --sage-200: #c6d9cc;
+  --sage-300: #9ebea9;
+  --sage-400: #729e82;
+  --sage-500: #528164;
+  --sage-600: #3d664d;
+  /* --cobalt-600: #3960be;
+  --ochre-600: #aa6922;
+  --plum-600: #894e7c; */
+  --sage-700: #32523f;
+  --sage-800: #294233;
+  --sage-900: #22372b;
+  --sage-950: #111e17;
 
   /* Surface & Canvas */
   --bg-page: var(--zinc-50);
@@ -106,18 +121,16 @@
   --text-muted: var(--zinc-500);
   --text-inverse: var(--color-white);
 
-  /* Primary Action (Terracotta) */
-  --action-bg: var(--terracotta-600); /* Main button background */
-  --action-bg-hover: var(--terracotta-700); /* Main button on hover */
-  --action-bg-active: var(
-    --terracotta-800
-  ); /* Main button when clicked/pressed */
-  --action-tint: var(--terracotta-50); /* Badge fill, selection highlight */
-  --action-tint-strong: var(--terracotta-100); /* Active selected tab */
-  --action-border: var(--terracotta-200); /* Highlighted container border */
-  --action-border-strong: var(--terracotta-500); /* Underline, selected tab  */
+  /* Primary Action (Sage) */
+  --action-bg: var(--sage-600); /* Main button background */
+  --action-bg-hover: var(--sage-700); /* Main button on hover */
+  --action-bg-active: var(--sage-800); /* Main button when clicked/pressed */
+  --action-tint: var(--sage-50); /* Badge fill, selection highlight */
+  --action-tint-strong: var(--sage-100); /* Active selected tab */
+  --action-border: var(--sage-200); /* Highlighted container border */
+  --action-border-strong: var(--sage-500); /* Underline, selected tab  */
   --action-active-text: var(
-    --terracotta-800
+    --sage-800
   ); /* selected tab or nav with tint background, link text */
 
   /* Destructive Action (Red) */
@@ -135,8 +148,8 @@
   --success-tint: var(--green-50);
 
   /* Focus & State */
-  --focus-ring: var(--terracotta-600);
-  --loading-state: var(--terracotta-800);
+  --focus-ring: var(--sage-600);
+  --loading-state: var(--sage-800);
 
   /* Media Overlays (Gallery controls, badges, scrims) */
   --overlay-bg: rgb(24 24 27 / 0.65); /* --zinc-900 @ 65% */

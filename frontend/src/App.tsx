@@ -1,8 +1,9 @@
 import { Outlet, useLocation } from 'react-router';
 import styles from './App.module.css';
-// import Header from './components/ui/Header/Header';
+import Header from './components/ui/Header/Header';
 // import { useMediaQuery } from './hooks/userMediaQuery';
 import { useEffect, useRef } from 'react';
+import Footer from './components/ui/Footer/Footer';
 
 function App() {
   // const isTablet = useMediaQuery('(max-width: 1023px)');
@@ -17,11 +18,13 @@ function App() {
 
   return (
     <div className={styles.appShell}>
-      {/* <Header className={styles.header} /> */}
+      <Header className={styles.header} />
 
       <main className={styles.main} ref={mainRef}>
         <Outlet />
       </main>
+
+      <Footer className={styles.footer} />
     </div>
   );
 }
