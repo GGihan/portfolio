@@ -3,11 +3,20 @@ import { createRoot } from 'react-dom/client';
 import './index.css';
 import { createBrowserRouter, RouterProvider } from 'react-router';
 import routes from './routes/routes';
+import '@mantine/core/styles.css';
+import { MantineProvider } from '@mantine/core';
+import { resolver, theme } from './themes/mantine.theme';
 
 const router = createBrowserRouter(routes);
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <MantineProvider
+      theme={theme}
+      cssVariablesResolver={resolver}
+      defaultColorScheme="light"
+    >
+      <RouterProvider router={router} />
+    </MantineProvider>
   </StrictMode>,
 );

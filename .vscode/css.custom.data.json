@@ -1,0 +1,9 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@mixin",
+      "description": "PostCSS mixin provided by postcss-preset-mantine (hover, light, dark, rtl, not-rtl)."
+    }
+  ]
+}

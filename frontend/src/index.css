@@ -1,5 +1,5 @@
 /* Lowest priority -> Highest priority */
-@layer reset, base;
+@layer reset, base, mantine;
 
 @font-face {
   font-family: 'Inter';
@@ -28,7 +28,7 @@
   font-display: swap;
   /* size-adjust: 110%; */
   /* adjustment for font vertical allignment */
-  /* ascent-override: 95%; */
+  ascent-override: 100%;
 }
 
 :root {
@@ -46,7 +46,7 @@
   --font-fallbacks:
     system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
     Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-  --font-brand: 'Newsreader', var(--font-fallbacks);
+  --font-brand: 'Newsreader', 'Georgia, serif', var(--font-fallbacks);
   --font-ui: 'Inter', var(--font-fallbacks);
   /* Colors */
   --color-white: #ffffff;
@@ -96,7 +96,6 @@
   --sage-700: #32523f;
   --sage-800: #294233;
   --sage-900: #22372b;
-  --sage-950: #111e17;
 
   /* Surface & Canvas */
   --bg-page: var(--zinc-50);
@@ -243,14 +242,14 @@
     scrollbar-color: var(--zinc-400) transparent;
   }
 
-  button,
+  /* button,
   input,
   textarea,
   select {
     font: inherit;
     font-size: 1rem;
     color: inherit;
-  }
+  } */
 
   label {
     font-size: 0.85rem;
@@ -261,28 +260,27 @@
     border: none;
   }
 
-  input,
+  /* input,
   textarea {
     padding: var(--space-s);
     background-color: var(--bg-input);
     border: 1px solid var(--border-default);
     border-radius: 8px;
-  }
+  } */
 
-  button {
+  /* button {
     display: inline-grid;
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    /* Removes blue rectangle when button is pressed */
     -webkit-tap-highlight-color: transparent;
     padding: var(--space-s);
     border: none;
     border-radius: var(--space-s);
     background-color: var(--btn-bg, var(--bg-button));
-  }
+  } */
 
-  button:disabled {
+  /* button:disabled {
     color: var(--text-muted);
     cursor: unset;
   }
@@ -302,26 +300,26 @@
   select:focus-visible {
     outline: 2px solid var(--focus-ring);
     outline-offset: 2px;
-  }
+  } */
 
-  input:focus-visible,
+  /* input:focus-visible, */
   /* input:active, */
-  textarea:focus-visible
-  /* textarea:active  */ {
-    /* outline: 2px solid var(--focus-ring); */
-    outline: none;
+  /* textarea:focus-visible */
+  /* textarea:active  { */
+  /* outline: 2px solid var(--focus-ring); */
+  /* outline: none;
     border-color: var(--focus-ring);
-  }
+  } */
 
   /* tabindex elements, custom scroll containers, Radix primitives */
-  [tabindex]:focus:not(:focus-visible) {
+  /* [tabindex]:focus:not(:focus-visible) {
     outline: none;
   }
 
   [tabindex]:focus-visible {
     outline: 2px solid var(--focus-ring);
     outline-offset: -2px;
-  }
+  } */
 }
 
 .flex-row {
@@ -381,4 +379,10 @@
   padding: var(--space-s);
   border: 1px solid var(--danger-border);
   border-radius: var(--space-s);
+}
+
+/* Mantine */
+
+.active-press:active:not([data-disabled]) {
+  filter: brightness(0.9);
 }

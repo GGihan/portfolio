@@ -14,6 +14,9 @@
     "source.fixAll.eslint": "explicit"
   },
 
+  // Recognize Mantine PostCSS @mixin rules
+  "css.customData": [".vscode/css.custom.data.json"],
+
   // Explicit formatter binding for TS/JS ecosystems
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"

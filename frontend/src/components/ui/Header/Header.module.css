@@ -9,6 +9,8 @@
 }
 
 .content {
+  align-items: center;
+  gap: var(--space-m);
   width: 100%;
   max-width: 1024px;
   padding-inline: var(--space-m);
@@ -26,7 +28,6 @@
   }
 
   .title {
-    font-weight: bold;
     font-size: 2.75rem;
   }
 }
