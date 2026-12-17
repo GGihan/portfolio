@@ -2,20 +2,25 @@
   position: sticky;
   top: 0;
   height: 64px;
+  flex-shrink: 0;
   z-index: var(--z-sticky);
 }
 
 .main {
   display: flex;
   flex-direction: column;
+  flex: 1;
   align-items: center;
 }
 
 .footer {
   height: 300px;
+  flex-shrink: 0;
 }
 
 .appShell {
+  display: flex;
+  flex-direction: column;
   height: 100dvh;
   overflow-y: auto;
 }

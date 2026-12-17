@@ -1,26 +1,7 @@
 .errorPage {
   min-height: 100dvh;
-  padding: var(--space-m);
+  padding: var(--mantine-spacing-md);
   justify-content: center;
   align-items: center;
-  gap: var(--space-m);
-}
-
-.linkButton {
-  justify-content: center;
-  width: 150px;
-  font-size: 1.5rem;
-  padding: var(--space-s) var(--space-m);
-  border: 1px solid var(--border-default);
-  border-radius: var(--space-s);
-}
-
-.linkButton:active:not(:disabled) {
-  background-color: var(--bg-button-active);
-}
-
-@media (hover: hover) {
-  .linkButton:hover:not(:active):not(:disabled) {
-    background-color: var(--bg-button-hover);
-  }
+  gap: var(--mantine-spacing-md);
 }

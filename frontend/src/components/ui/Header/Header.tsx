@@ -1,6 +1,7 @@
 import { ActionIcon, Button } from '@mantine/core';
 import styles from './Header.module.css';
 import { HdIcon } from 'lucide-react';
+import MainNav from '../MainNav/MainNav';
 
 interface HeaderProps {
   className?: string;
@@ -19,8 +20,9 @@ export default function Header({ className }: HeaderProps) {
           Mantine is working
         </Button>
         <ActionIcon variant="subtle" color="zinc" aria-label="Toggle HD">
-          <HdIcon></HdIcon>
+          <HdIcon />
         </ActionIcon>
+        <MainNav />
       </div>
     </header>
   );

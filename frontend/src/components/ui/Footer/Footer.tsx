@@ -37,7 +37,7 @@ export default function Footer({ className }: FooterProps) {
   return (
     <footer className={combinedClassName}>
       <nav aria-label="Social media links">
-        <Group component="ul" gap="sm" wrap="nowrap">
+        <Group component="ul" gap="md" wrap="nowrap">
           {SOCIAL_LINKS.map((link) => (
             <li key={link.name}>
               <ActionIcon
