@@ -1,6 +1,7 @@
 import {
   ActionIcon,
   createTheme,
+  Toggle,
   type CSSVariablesResolver,
 } from '@mantine/core';
 
@@ -52,6 +53,11 @@ export const theme = createTheme({
   },
   components: {
     ActionIcon: ActionIcon.extend({
+      defaultProps: {
+        size: 'xl',
+      },
+    }),
+    Toggle: Toggle.extend({
       defaultProps: {
         size: 'xl',
       },

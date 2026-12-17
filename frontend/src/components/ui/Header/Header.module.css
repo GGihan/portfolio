@@ -16,18 +16,8 @@
   padding-inline: var(--mantine-spacing-md);
 }
 
-.title {
-  font-weight: bold;
-  font-size: var(--mantine-h1-font-size);
-  font-family: var(--mantine-font-family-headings);
-}
-
 @media (min-width: 1024px) {
   .content {
     padding-inline: var(--mantine-spacing-lg);
-  }
-
-  .title {
-    font-size: 2.75rem;
   }
 }

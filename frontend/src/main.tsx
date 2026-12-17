@@ -14,7 +14,7 @@ createRoot(document.getElementById('root')!).render(
     <MantineProvider
       theme={theme}
       cssVariablesResolver={resolver}
-      defaultColorScheme="light"
+      defaultColorScheme="auto"
     >
       <RouterProvider router={router} />
     </MantineProvider>
