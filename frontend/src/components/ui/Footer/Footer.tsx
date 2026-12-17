@@ -1,6 +1,8 @@
 import styles from './Footer.module.css';
 import github from '@/assets/icons/github.svg';
 import linkedin from '@/assets/icons/linkedin.svg';
+import { ActionIcon, Text } from '@mantine/core';
+import { Group } from '@mantine/core';
 
 const SOCIAL_LINKS = [
   {
@@ -34,31 +36,34 @@ export default function Footer({ className }: FooterProps) {
 
   return (
     <footer className={combinedClassName}>
-      <nav className={styles.socials} aria-label="Social media links">
-        <ul className={`${styles.socialsList} flex-row`}>
+      <nav aria-label="Social media links">
+        <Group component="ul" gap="sm" wrap="nowrap">
           {SOCIAL_LINKS.map((link) => (
-            <li key={link.name} className={styles.socialsItem}>
-              <a
-                className={styles.socialsLink}
+            <li key={link.name}>
+              <ActionIcon
+                component="a"
                 href={link.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={link.label}
+                variant="subtle"
+                color="zinc"
               >
                 <img
                   className={styles.socialsIcon}
                   src={link.icon}
                   alt=""
-                  width="24"
-                  height="24"
-                  role="presentation"
+                  width={24}
+                  height={24}
                 />
-              </a>
+              </ActionIcon>
             </li>
           ))}
-        </ul>
+        </Group>
       </nav>
-      <p>@GGihan</p>
+      <Text size="lg" c="dimmed">
+        @GGihan
+      </Text>
     </footer>
   );
 }

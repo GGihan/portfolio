@@ -18,12 +18,7 @@ export default function Header({ className }: HeaderProps) {
         <Button variant="filled" color="red">
           Mantine is working
         </Button>
-        <ActionIcon
-          variant="filled"
-          color="dark"
-          size="xl"
-          aria-label="Toggle HD"
-        >
+        <ActionIcon variant="subtle" color="zinc" aria-label="Toggle HD">
           <HdIcon></HdIcon>
         </ActionIcon>
       </div>

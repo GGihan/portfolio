@@ -17,6 +17,23 @@
   // Recognize Mantine PostCSS @mixin rules
   "css.customData": [".vscode/css.custom.data.json"],
 
+  // Cross-file CSS variable autocomplete (index.css + Mantine)
+  "cssVariables.lookupFiles": [
+    "frontend/src/index.css",
+    "node_modules/@mantine/core/styles.css"
+  ],
+  "cssVariables.blacklistFolders": [
+    "**/.cache",
+    "**/.DS_Store",
+    "**/.git",
+    "**/.hg",
+    "**/.next",
+    "**/.svn",
+    "**/bower_components",
+    "**/CVS",
+    "**/dist"
+  ],
+
   // Explicit formatter binding for TS/JS ecosystems
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"

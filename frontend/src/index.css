@@ -97,41 +97,6 @@
   --sage-800: #294233;
   --sage-900: #22372b;
 
-  /* Surface & Canvas */
-  --bg-page: var(--zinc-50);
-  --bg-card: var(--color-white);
-  --bg-modal: var(--color-white);
-  --bg-layout: var(--color-white);
-  --bg-input: var(--color-white);
-  --bg-hover: var(--zinc-100);
-  --bg-avatar: var(--zinc-100);
-  --bg-grid: var(--zinc-200);
-  --bg-button: var(--color-white);
-  --bg-button-hover: var(--zinc-100);
-  --bg-button-active: var(--zinc-200);
-
-  /* Borders & Dividers */
-  --border-default: var(--zinc-200);
-  --border-focus: var(--zinc-400);
-
-  /* Typography */
-  --text-primary: var(--zinc-950);
-  --text-secondary: var(--zinc-600);
-  --text-muted: var(--zinc-500);
-  --text-inverse: var(--color-white);
-
-  /* Primary Action (Sage) */
-  --action-bg: var(--sage-600); /* Main button background */
-  --action-bg-hover: var(--sage-700); /* Main button on hover */
-  --action-bg-active: var(--sage-800); /* Main button when clicked/pressed */
-  --action-tint: var(--sage-50); /* Badge fill, selection highlight */
-  --action-tint-strong: var(--sage-100); /* Active selected tab */
-  --action-border: var(--sage-200); /* Highlighted container border */
-  --action-border-strong: var(--sage-500); /* Underline, selected tab  */
-  --action-active-text: var(
-    --sage-800
-  ); /* selected tab or nav with tint background, link text */
-
   /* Destructive Action (Red) */
   --danger: var(--red-500);
   --danger-bg: var(--red-600);
@@ -147,7 +112,6 @@
   --success-tint: var(--green-50);
 
   /* Focus & State */
-  --focus-ring: var(--sage-600);
   --loading-state: var(--sage-800);
 
   /* Media Overlays (Gallery controls, badges, scrims) */
@@ -181,6 +145,14 @@
   --shadow-s: 0 2px 5px rgba(0, 0, 0, 0.1);
   --shadow-l: 0 10px 25px rgba(0, 0, 0, 0.25);
   --shadow-right-l: 5px 0px 20px 5px rgba(0, 0, 0, 0.5);
+
+  /* Indexed by VS Code for autocomplete; overridden at runtime by Mantine resolver */
+  --bg-surface: #ffffff;
+  --bg-avatar: #f4f4f5;
+
+  --mantine-spacing-xxs: 0.25rem;
+  --mantine-spacing-xxl: 3rem;
+  --mantine-spacing-xxxl: 4rem;
 }
 
 @layer reset {
@@ -239,7 +211,11 @@
   }
 
   #root {
-    scrollbar-color: var(--zinc-400) transparent;
+    scrollbar-color: var(--mantine-color-zinc-4) transparent;
+  }
+
+  [data-mantine-color-scheme='dark'] #root {
+    scrollbar-color: var(--mantine-color-zinc-6) transparent;
   }
 
   /* button,
@@ -383,6 +359,6 @@
 
 /* Mantine */
 
-.active-press:active:not([data-disabled]) {
+.active-press:active:hover:not([data-disabled]) {
   filter: brightness(0.9);
 }

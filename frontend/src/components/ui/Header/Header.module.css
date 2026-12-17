@@ -1,8 +1,8 @@
 .headerContainer {
   align-items: center;
   justify-content: center;
-  background-color: color-mix(in srgb, var(--bg-layout) 85%, transparent);
-  border-bottom: 1px solid var(--border-default);
+  background-color: color-mix(in srgb, var(--bg-surface) 85%, transparent);
+  border-bottom: 1px solid var(--mantine-color-default-border);
   box-shadow: var(--shadow-s);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
@@ -10,21 +10,21 @@
 
 .content {
   align-items: center;
-  gap: var(--space-m);
+  gap: var(--mantine-spacing-md);
   width: 100%;
   max-width: 1024px;
-  padding-inline: var(--space-m);
+  padding-inline: var(--mantine-spacing-md);
 }
 
 .title {
   font-weight: bold;
-  font-size: var(--space-xl);
-  font-family: var(--font-brand);
+  font-size: var(--mantine-h1-font-size);
+  font-family: var(--mantine-font-family-headings);
 }
 
 @media (min-width: 1024px) {
   .content {
-    padding-inline: var(--space-l);
+    padding-inline: var(--mantine-spacing-lg);
   }
 
   .title {

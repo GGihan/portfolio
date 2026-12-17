@@ -1,9 +1,9 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
+import '@mantine/core/styles.css';
 import './index.css';
 import { createBrowserRouter, RouterProvider } from 'react-router';
 import routes from './routes/routes';
-import '@mantine/core/styles.css';
 import { MantineProvider } from '@mantine/core';
 import { resolver, theme } from './themes/mantine.theme';
 

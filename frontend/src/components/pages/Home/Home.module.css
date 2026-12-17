@@ -11,9 +11,18 @@
   justify-content: center;
   background: linear-gradient(
     180deg,
-    var(--sage-200) 0%,
-    var(--sage-100) 55%,
-    var(--bg-page) 100%
+    var(--mantine-primary-color-2) 0%,
+    var(--mantine-primary-color-1) 55%,
+    var(--mantine-color-body) 100%
+  );
+}
+
+[data-mantine-color-scheme='dark'] .aboutSection {
+  background: linear-gradient(
+    180deg,
+    var(--mantine-primary-color-8) 0%,
+    var(--mantine-primary-color-9) 55%,
+    var(--mantine-color-body) 100%
   );
 }
 
