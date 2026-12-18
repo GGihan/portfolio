@@ -1,26 +1,26 @@
 import styles from './Footer.module.css';
-import github from '@/assets/icons/github.svg';
-import linkedin from '@/assets/icons/linkedin.svg';
-import { ActionIcon, Text } from '@mantine/core';
-import { Group } from '@mantine/core';
+import { ActionIcon, Group, Text } from '@mantine/core';
+import { SiGithub } from 'react-icons/si';
+import { FaLinkedin } from 'react-icons/fa6';
+// import { SiX } from 'react-icons/si';
 
 const SOCIAL_LINKS = [
   {
     name: 'GitHub',
     url: 'https://github.com/GGihan',
-    icon: github,
+    icon: SiGithub,
     label: 'GitHub profile (opens in a new tab)',
   },
   {
     name: 'LinkedIn',
     url: 'https://www.linkedin.com/in/cihan-isikli',
-    icon: linkedin,
+    icon: FaLinkedin,
     label: 'LinkedIn homepage (opens in a new tab)',
   },
   // {
   //   name: 'X',
   //   url: 'https://x.com/',
-  //   icon: xcom,
+  //   icon: SiX,
   //   label: 'X homepage (opens in a new tab)',
   // },
 ];
@@ -35,30 +35,27 @@ export default function Footer({ className }: FooterProps) {
     .join(' ');
 
   return (
-    <footer className={combinedClassName}>
+    <footer id="contact" className={combinedClassName}>
       <nav aria-label="Social media links">
-        <Group component="ul" gap="md" wrap="nowrap">
-          {SOCIAL_LINKS.map((link) => (
-            <li key={link.name}>
-              <ActionIcon
-                component="a"
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={link.label}
-                variant="subtle"
-                color="zinc"
-              >
-                <img
-                  className={styles.socialsIcon}
-                  src={link.icon}
-                  alt=""
-                  width={24}
-                  height={24}
-                />
-              </ActionIcon>
-            </li>
-          ))}
+        <Group component="ul" gap="lg" wrap="nowrap">
+          {SOCIAL_LINKS.map((link) => {
+            const Icon = link.icon;
+            return (
+              <li key={link.name}>
+                <ActionIcon
+                  component="a"
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={link.label}
+                  variant="subtle"
+                  color="zinc"
+                >
+                  <Icon size={24} aria-hidden="true" />
+                </ActionIcon>
+              </li>
+            );
+          })}
         </Group>
       </nav>
       <Text size="lg" c="dimmed">

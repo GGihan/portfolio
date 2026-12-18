@@ -2,7 +2,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: var(--mantine-spacing-md);
+  gap: var(--mantine-spacing-lg);
   /* border-top: 1px solid var(--border-default); */
   background: linear-gradient(
     180deg,
@@ -20,8 +20,5 @@
       var(--mantine-primary-color-9) 45%,
       var(--mantine-primary-color-8) 100%
     );
-  }
-  .socialsIcon {
-    filter: invert(1);
   }
 }

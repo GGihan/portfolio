@@ -1,6 +1,6 @@
 import {
   ActionIcon,
-  Anchor,
+  Badge,
   createTheme,
   NavLink,
   Toggle,
@@ -70,6 +70,9 @@ export const theme = createTheme({
           fontSize: 'var(--mantine-font-size-lg)',
         },
       },
+    }),
+    Badge: Badge.extend({
+      styles: { section: { marginInlineEnd: 10 } },
     }),
     // Anchor: Anchor.extend({
     //   defaultProps: {
