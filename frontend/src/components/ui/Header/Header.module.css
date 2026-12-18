@@ -8,6 +8,16 @@
   backdrop-filter: blur(12px);
 }
 
+.drawerInner {
+  padding-inline: 8px;
+}
+
+.drawerContent {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border: 2px solid var(--mantine-color-default-border);
+}
+
 .content {
   align-items: center;
   gap: var(--mantine-spacing-md);

@@ -1,6 +1,8 @@
 import {
   ActionIcon,
+  Anchor,
   createTheme,
+  NavLink,
   Toggle,
   type CSSVariablesResolver,
 } from '@mantine/core';
@@ -62,6 +64,18 @@ export const theme = createTheme({
         size: 'xl',
       },
     }),
+    NavLink: NavLink.extend({
+      styles: {
+        label: {
+          fontSize: 'var(--mantine-font-size-lg)',
+        },
+      },
+    }),
+    // Anchor: Anchor.extend({
+    //   defaultProps: {
+    //     size: 'lg',
+    //   },
+    // }),
   },
   defaultRadius: 'md',
   fontFamily: 'var(--font-ui)',
