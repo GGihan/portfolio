@@ -193,12 +193,10 @@
   body,
   #root {
     height: 100%;
+    scroll-behavior: smooth;
   }
 
   body {
-    font-family: var(--font-ui);
-    background-color: var(--bg-page);
-    color: var(--text-primary);
     /* Forces numbers to be uniform height and equal width */
     font-variant-numeric: lining-nums tabular-nums;
     /* Fallback for older fonts/browsers */
@@ -217,75 +215,6 @@
   [data-mantine-color-scheme='dark'] #root {
     scrollbar-color: var(--mantine-color-zinc-6) transparent;
   }
-
-  /* button,
-  input,
-  textarea,
-  select {
-    font: inherit;
-    font-size: 1rem;
-    color: inherit;
-  } */
-
-  label {
-    font-size: 0.85rem;
-    /* color: var(--color-white); */
-  }
-
-  select {
-    border: none;
-  }
-
-  /* input,
-  textarea {
-    padding: var(--space-s);
-    background-color: var(--bg-input);
-    border: 1px solid var(--border-default);
-    border-radius: 8px;
-  } */
-
-  /* button {
-    display: inline-grid;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-    padding: var(--space-s);
-    border: none;
-    border-radius: var(--space-s);
-    background-color: var(--btn-bg, var(--bg-button));
-  } */
-
-  /* button:disabled {
-    color: var(--text-muted);
-    cursor: unset;
-  }
-
-  @media (hover: hover) {
-    button:where(:hover:not(:active):not(:disabled)) {
-      background-color: var(--btn-bg-hover, var(--bg-button-hover));
-    }
-  }
-
-  button:where(:active:not(:disabled)) {
-    background-color: var(--btn-bg-active, var(--bg-button-active));
-  }
-
-  button:focus-visible,
-  a:focus-visible,
-  select:focus-visible {
-    outline: 2px solid var(--focus-ring);
-    outline-offset: 2px;
-  } */
-
-  /* input:focus-visible, */
-  /* input:active, */
-  /* textarea:focus-visible */
-  /* textarea:active  { */
-  /* outline: 2px solid var(--focus-ring); */
-  /* outline: none;
-    border-color: var(--focus-ring);
-  } */
 
   /* tabindex elements, custom scroll containers, Radix primitives */
   /* [tabindex]:focus:not(:focus-visible) {

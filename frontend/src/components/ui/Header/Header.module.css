@@ -8,6 +8,14 @@
   backdrop-filter: blur(12px);
 }
 
+.content {
+  align-items: center;
+  gap: var(--mantine-spacing-md);
+  width: 100%;
+  max-width: 1024px;
+  padding-inline: var(--mantine-spacing-md);
+}
+
 .drawerInner {
   padding-inline: 8px;
 }
@@ -18,12 +26,9 @@
   border: 2px solid var(--mantine-color-default-border);
 }
 
-.content {
-  align-items: center;
-  gap: var(--mantine-spacing-md);
-  width: 100%;
-  max-width: 1024px;
-  padding-inline: var(--mantine-spacing-md);
+.navLinkRoot {
+  width: auto;
+  border-radius: var(--mantine-radius-md);
 }
 
 @media (min-width: 1024px) {

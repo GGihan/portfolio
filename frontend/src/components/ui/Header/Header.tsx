@@ -39,11 +39,8 @@ export default function Header({ className }: HeaderProps) {
                 key={link.href}
                 label={link.label}
                 href={link.href}
-                styles={{
-                  root: {
-                    width: 'auto',
-                    borderRadius: 'var(--mantine-radius-md)',
-                  },
+                classNames={{
+                  root: styles.navLinkRoot,
                 }}
               />
             ))}
