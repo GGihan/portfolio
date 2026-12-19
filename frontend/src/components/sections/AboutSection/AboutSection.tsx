@@ -1,6 +1,16 @@
-import { Box, Flex, Image, Stack, Text, Title } from '@mantine/core';
+import {
+  ActionIcon,
+  Box,
+  Flex,
+  Group,
+  Image,
+  Stack,
+  Text,
+  Title,
+} from '@mantine/core';
 import styles from './AboutSection.module.css';
 import testScreenshot from '@/assets/images/portrait.jpeg';
+import { SOCIAL_LINKS } from '@/assets/data/Skills.data';
 
 export default function AboutSection() {
   return (
@@ -11,25 +21,51 @@ export default function AboutSection() {
         align={{ base: 'flex-start', sm: 'center' }}
         gap="xxl"
       >
-        <Stack className={styles.textContainer} flex={1}>
-          <Title order={1} fz={30}>
-            About Me
-          </Title>
+        <Stack className={styles.textContainer} flex={1} gap="lg">
+          <Title order={1}>About Me</Title>
           <Text
             fz={'xl'}
             maw="65ch"
             style={{ textWrap: 'pretty', whiteSpace: 'pre-line' }}
           >
-            This is just some test text so I can see it in action and judge it
-            for that purpose hello hello hello hellohellohelllohehhloeeohe heho
-            eh oehe. This is just some test text so I can see it in action and
-            judge it for that purpose hello hello hello
-            hellohellohelllohehhloeeohe heho eh oehe This is just some test text
-            so I can see it in action and judge it for that purpose hello hello
-            hello hellohellohelllohehhloeeohe heho eh oeheThis is just some test
-            text so I can see it in action and judge it for that purpose hello
-            hello hello hellohellohelllohehhloeeohe heho eh oehe
+            {`Hey, I'm Cihan.
+            A self-taught full-stack web developer with over a
+            year of experience building modern web applications with
+            React, TypeScript, Express, and Prisma.
+            
+            I started my journey through The Odin Project,
+            focusing on fundamentals, architecture, and full-stack projects.
+
+            Before transitioning into software development,
+            I trained and worked as an industrial electronics technician for 7 years.
+
+            That background gave me a strong foundation in systematic problem-solving, maintenance, testing, and high standards for safety and quality. 
+            Those skills now help me build reliable, maintainable and secure software.`}
           </Text>
+
+          <nav aria-label="Social media links">
+            <Group component="ul" gap="md" wrap="nowrap" justify="flex-end">
+              {SOCIAL_LINKS.map((link) => {
+                const Icon = link.icon;
+                return (
+                  <li key={link.name}>
+                    <ActionIcon
+                      component="a"
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={link.label}
+                      size={48}
+                      variant="subtle"
+                      color="zinc"
+                    >
+                      <Icon size={28} aria-hidden="true" />
+                    </ActionIcon>
+                  </li>
+                );
+              })}
+            </Group>
+          </nav>
         </Stack>
         <Box className={styles.imageContainer}>
           <Image src={testScreenshot} w={300} radius="lg" alt="Portrait" />

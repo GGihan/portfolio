@@ -1,6 +1,17 @@
+import type { IconType } from 'react-icons';
+import { FaLinkedin } from 'react-icons/fa6';
+import { SiGithub } from 'react-icons/si';
+
 export interface SkillCategory {
   name: string;
   skills: string[];
+}
+
+export interface SocialLink {
+  name: string;
+  url: string;
+  icon: IconType;
+  label: string;
 }
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
@@ -50,4 +61,25 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     name: 'Tools & Workflow',
     skills: ['Git', 'GitHub', 'Linux'],
   },
+];
+
+export const SOCIAL_LINKS: SocialLink[] = [
+  {
+    name: 'GitHub',
+    url: 'https://github.com/GGihan',
+    icon: SiGithub,
+    label: 'GitHub profile (opens in a new tab)',
+  },
+  {
+    name: 'LinkedIn',
+    url: 'https://www.linkedin.com/in/cihan-isikli',
+    icon: FaLinkedin,
+    label: 'LinkedIn homepage (opens in a new tab)',
+  },
+  // {
+  //   name: 'X',
+  //   url: 'https://x.com/',
+  //   icon: SiX,
+  //   label: 'X homepage (opens in a new tab)',
+  // },
 ];
