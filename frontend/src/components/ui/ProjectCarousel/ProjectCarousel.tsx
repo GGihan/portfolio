@@ -57,7 +57,7 @@ export function ProjectCarousel({
               <Image
                 src={src}
                 alt={`${title} screenshot ${index + 1}`}
-                fit="contain" // or "contain" if mixing mobile/desktop shots
+                fit="contain" // or "cover"
                 style={{ aspectRatio: '16 / 9', width: '100%' }}
               />
             </UnstyledButton>
@@ -82,6 +82,7 @@ export function ProjectCarousel({
         <Carousel
           withIndicators
           classNames={{
+            control: styles.control,
             indicator: styles.indicator,
             indicators: styles.indicators,
           }}

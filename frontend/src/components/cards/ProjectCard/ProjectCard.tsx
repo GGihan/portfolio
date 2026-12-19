@@ -4,7 +4,6 @@ import {
   Divider,
   Flex,
   Group,
-  Image,
   Stack,
   Text,
   Title,
@@ -47,15 +46,8 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           {project.description}
         </Text>
 
-        {/* <Image
-          className={styles.image}
-          w={{ base: '100%', md: 500 }}
-          src={project.image}
-          alt={project.title}
-        /> */}
         <ProjectCarousel
-          classNameCarousel={styles.image}
-          // w={{ base: '100%', md: 500 }}
+          classNameCarousel={styles.carousel}
           images={project.images}
           title={project.title}
         />

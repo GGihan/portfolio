@@ -1,4 +1,4 @@
-.image {
+.carousel {
   border-radius: var(--mantine-radius-lg);
   outline: 2px solid var(--mantine-color-default-border);
   overflow: hidden;
@@ -6,7 +6,7 @@
 }
 
 @media (min-width: 64em) {
-  .image {
+  .carousel {
     width: 500px;
   }
 }

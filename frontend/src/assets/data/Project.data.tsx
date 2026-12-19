@@ -4,8 +4,19 @@ import odinGramNotificationImage from '@/assets/images/odin_gram_notification_pa
 import odinGramProfileImage from '@/assets/images/odin_gram_profile_page.png';
 import odinGramProfileMobileImage from '@/assets/images/odin_gram_profile_page_mobile.png';
 
-import messagingAppRegisterImage from '@/assets/images/messaging-app_register.png';
+import messagingAppChatImage from '@/assets/images/messaging-app_chat.png';
+import messagingAppFriendsImage from '@/assets/images/messaging-app_friends.png';
+import messagingAppAddMembersImage from '@/assets/images/messaging-app_add_members.png';
+import messagingAppProfileImage from '@/assets/images/messaging-app_profile.png';
+import messagingAppChatListMobileImage from '@/assets/images/messaging-app_chat_list_mobile.png';
+
 import whereIsWaldoHomeImage from '@/assets/images/where-is-waldo_home.png';
+import whereIsWaldoImageImage from '@/assets/images/where-is-waldo_image.png';
+// import whereIsWaldoIntroImage from '@/assets/images/where-is-waldo_intro.png';
+import whereIsWaldoOverviewImage from '@/assets/images/where-is-waldo_overview.png';
+// import whereIsWaldoScoreImage from '@/assets/images/where-is-waldo_score.png';
+import whereIsWaldoSelectionImage from '@/assets/images/where-is-waldo_selection.png';
+import whereIsWaldoSelectionMobileImage from '@/assets/images/where-is-waldo_selection_mobile.png';
 
 export const PROJECTS = [
   {
@@ -32,39 +43,51 @@ export const PROJECTS = [
     githubUrl: 'https://github.com/GGihan/odin-gram',
     liveUrl: 'https://odin-gram.vercel.app/login',
   },
-  //   {
-  //     title: 'SmokeTrail',
-  //     description: `A real-time messaging web app for staying connected through direct and group conversations.
+  {
+    title: 'SmokeTrail',
+    description: `A real-time messaging web app for staying connected through direct and group conversations.
 
-  // Users can send text and image messages, manage friends and blocked users, and track online status. It also includes editable profiles and group chat controls for adding members, editing details, and promoting or demoting admins.`,
-  //     image: messagingAppRegisterImage,
-  //     techStack: [
-  //       'JavaScript',
-  //       'React',
-  //       'Express',
-  //       'Prisma ORM',
-  //       'Jest',
-  //       'Express Validator',
-  //       'Socket.io',
-  //     ],
-  //     githubUrl: 'https://github.com/GGihan/messaging-app',
-  //     liveUrl: 'https://messaging-app-one-phi.vercel.app/login',
-  //   },
-  //   {
-  //     title: 'Where is Waldo',
-  //     description: `An interactive photo-tagging game inspired by the classic hidden-object books.
+  Users can send text and image messages, manage friends and blocked users, and track online status. It also includes editable profiles and group chat controls for adding members, editing details, and promoting or demoting admins.`,
+    images: [
+      messagingAppChatImage,
+      messagingAppFriendsImage,
+      messagingAppAddMembersImage,
+      messagingAppProfileImage,
+      messagingAppChatListMobileImage,
+    ],
+    techStack: [
+      'JavaScript',
+      'React',
+      'Express',
+      'Prisma ORM',
+      'Jest',
+      'Express Validator',
+      'Socket.io',
+    ],
+    githubUrl: 'https://github.com/GGihan/messaging-app',
+    liveUrl: 'https://messaging-app-one-phi.vercel.app/login',
+  },
+  {
+    title: 'Where is Waldo',
+    description: `An interactive photo-tagging game inspired by the classic hidden-object books.
 
-  // Players search through crowded, detailed illustrations to find Waldo and his friends hidden in the scene, competing for the fastest completion time on the leaderboard.`,
-  //     image: whereIsWaldoHomeImage,
-  //     techStack: [
-  //       'JavaScript',
-  //       'React',
-  //       'Express',
-  //       'Prisma ORM',
-  //       'Jest',
-  //       'Express Validator',
-  //     ],
-  //     githubUrl: 'https://github.com/GGihan/where-is-waldo',
-  //     liveUrl: 'https://where-is-waldo-frontend-ivory.vercel.app/',
-  //   },
+  Players search through crowded, detailed illustrations to find Waldo and his friends hidden in the scene, competing for the fastest completion time on the leaderboard.`,
+    images: [
+      whereIsWaldoImageImage,
+      whereIsWaldoSelectionImage,
+      whereIsWaldoOverviewImage,
+      whereIsWaldoHomeImage,
+      whereIsWaldoSelectionMobileImage,
+    ],
+    techStack: [
+      'JavaScript',
+      'React',
+      'Express',
+      'Prisma ORM',
+      'Jest',
+      'Express Validator',
+    ],
+    githubUrl: 'https://github.com/GGihan/where-is-waldo',
+    liveUrl: 'https://where-is-waldo-frontend-ivory.vercel.app/',
+  },
 ];
