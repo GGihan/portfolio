@@ -1,6 +1,5 @@
-import { Stack, Title } from '@mantine/core';
+import { Divider, Stack, Title } from '@mantine/core';
 import styles from './ProjectSection.module.css';
-import { Fragment } from 'react/jsx-runtime';
 import ProjectCard from '@/components/cards/ProjectCard/ProjectCard';
 import { PROJECTS } from '@/assets/data/Project.data';
 
@@ -12,10 +11,10 @@ export default function ProjectSection() {
           Projects
         </Title>
 
+        <Divider />
+
         {PROJECTS.map((project) => (
-          <Fragment key={project.title}>
-            <ProjectCard project={project} />
-          </Fragment>
+          <ProjectCard key={project.title} project={project} />
         ))}
       </Stack>
     </section>
