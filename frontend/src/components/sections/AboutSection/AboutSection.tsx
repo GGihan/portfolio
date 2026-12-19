@@ -15,7 +15,11 @@ export default function AboutSection() {
           <Title order={1} fz={30}>
             About Me
           </Title>
-          <Text fz={'xl'}>
+          <Text
+            fz={'xl'}
+            maw="65ch"
+            style={{ textWrap: 'pretty', whiteSpace: 'pre-line' }}
+          >
             This is just some test text so I can see it in action and judge it
             for that purpose hello hello hello hellohellohelllohehhloeeohe heho
             eh oehe. This is just some test text so I can see it in action and

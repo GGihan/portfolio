@@ -13,12 +13,13 @@ import styles from './ProjectCard.module.css';
 import { TECH_ICONS } from '@/assets/data/TechIcons';
 import { SiGithub } from 'react-icons/si';
 import { ExternalLink } from 'lucide-react';
+import { ProjectCarousel } from '@/components/ui/ProjectCarousel/ProjectCarousel';
 
 interface ProjectCardProps {
   project: {
     title: string;
     description: string;
-    image: string;
+    images: string[];
     techStack: string[];
     githubUrl: string;
     liveUrl: string;
@@ -46,11 +47,17 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           {project.description}
         </Text>
 
-        <Image
+        {/* <Image
           className={styles.image}
           w={{ base: '100%', md: 500 }}
           src={project.image}
           alt={project.title}
+        /> */}
+        <ProjectCarousel
+          classNameCarousel={styles.image}
+          // w={{ base: '100%', md: 500 }}
+          images={project.images}
+          title={project.title}
         />
       </Flex>
 

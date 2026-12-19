@@ -12,10 +12,9 @@ export default function ProjectSection() {
           Projects
         </Title>
 
-        {PROJECTS.map((project, index) => (
+        {PROJECTS.map((project) => (
           <Fragment key={project.title}>
             <ProjectCard project={project} />
-            {/* {index < PROJECTS.length - 1 && <Divider />} */}
           </Fragment>
         ))}
       </Stack>
