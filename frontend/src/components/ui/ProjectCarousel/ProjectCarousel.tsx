@@ -52,7 +52,7 @@ export function ProjectCarousel({
               onClick={() => handleOpen(index)}
               aria-label={`View ${title} screenshot ${index + 1} full size`}
               w="100%"
-              style={{ display: 'block', cursor: 'zoom-in' }}
+              style={{ display: 'block' }}
             >
               <Image
                 src={src}
