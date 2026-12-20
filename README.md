@@ -46,6 +46,5 @@ npm run dev
 ## Sources
 
 - **Fonts:**
-
-Newsreader, designed by Production Type
-Inter, designed by Rasmus Andersson
+  - Newsreader, designed by Production Type
+  - Inter, designed by Rasmus Andersson
