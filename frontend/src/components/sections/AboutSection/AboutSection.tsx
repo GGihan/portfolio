@@ -42,6 +42,15 @@ export default function AboutSection() {
             That background gave me a strong foundation in systematic problem-solving, maintenance, testing, and high standards for safety and quality. 
             Those skills now help me build reliable, maintainable and secure software.`}
           </Text>
+        </Stack>
+
+        <Flex
+          direction="column"
+          align="center"
+          gap="md"
+          w={{ base: '100%', sm: 'auto' }}
+        >
+          <Image src={testScreenshot} w={300} radius="lg" alt="Portrait" />
 
           <nav aria-label="Social media links">
             <Group component="ul" gap="md" wrap="nowrap" justify="flex-end">
@@ -66,10 +75,7 @@ export default function AboutSection() {
               })}
             </Group>
           </nav>
-        </Stack>
-        <Box className={styles.imageContainer}>
-          <Image src={testScreenshot} w={300} radius="lg" alt="Portrait" />
-        </Box>
+        </Flex>
       </Flex>
     </section>
   );
