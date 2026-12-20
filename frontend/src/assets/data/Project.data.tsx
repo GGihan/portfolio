@@ -42,6 +42,7 @@ export const PROJECTS = [
     ],
     githubUrl: 'https://github.com/GGihan/odin-gram',
     liveUrl: 'https://odin-gram.vercel.app/login',
+    healthUrl: 'https://odin-gram.onrender.com/api/health',
   },
   {
     title: 'SmokeTrail',
@@ -66,6 +67,7 @@ export const PROJECTS = [
     ],
     githubUrl: 'https://github.com/GGihan/messaging-app',
     liveUrl: 'https://messaging-app-one-phi.vercel.app/login',
+    healthUrl: 'https://messaging-app-ur0j.onrender.com/api/health',
   },
   {
     title: 'Where is Waldo',
@@ -89,5 +91,6 @@ export const PROJECTS = [
     ],
     githubUrl: 'https://github.com/GGihan/where-is-waldo',
     liveUrl: 'https://where-is-waldo-frontend-ivory.vercel.app/',
+    healthUrl: 'https://where-is-waldo-diuv.onrender.com/api/health',
   },
 ];

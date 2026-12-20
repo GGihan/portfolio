@@ -13,6 +13,7 @@ import { TECH_ICONS } from '@/assets/data/TechIcons';
 import { SiGithub } from 'react-icons/si';
 import { ExternalLink } from 'lucide-react';
 import { ProjectCarousel } from '@/components/ui/ProjectCarousel/ProjectCarousel';
+import { ProjectStatusBadge } from '@/components/ui/ProjectStatusBadge/ProjectStatusBadge';
 
 interface ProjectCardProps {
   project: {
@@ -22,10 +23,15 @@ interface ProjectCardProps {
     techStack: string[];
     githubUrl: string;
     liveUrl: string;
+    healthUrl?: string;
   };
+  healthCheckEnabled: boolean;
 }
 
-export default function ProjectCard({ project }: ProjectCardProps) {
+export default function ProjectCard({
+  project,
+  healthCheckEnabled,
+}: ProjectCardProps) {
   return (
     <Stack gap={'xl'}>
       <Title order={3} fz="h2">
@@ -67,30 +73,37 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         ))}
       </Group>
 
-      <Group gap={'md'} ml="auto">
-        <Button
-          component="a"
-          href={project.githubUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          variant="default"
-          size="sm"
-          leftSection={<SiGithub size={16} />}
-        >
-          GitHub
-        </Button>
+      <Stack gap={'md'} ml="auto" align="flex-end">
+        <Group gap={'md'} ml="auto">
+          <Button
+            component="a"
+            href={project.githubUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            variant="default"
+            size="sm"
+            leftSection={<SiGithub size={16} />}
+          >
+            GitHub
+          </Button>
 
-        <Button
-          component="a"
-          href={project.liveUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          size="sm"
-          rightSection={<ExternalLink size={16} />}
-        >
-          Website
-        </Button>
-      </Group>
+          <Button
+            component="a"
+            href={project.liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            size="sm"
+            rightSection={<ExternalLink size={16} />}
+          >
+            Website
+          </Button>
+        </Group>
+
+        <ProjectStatusBadge
+          healthUrl={project.healthUrl}
+          enabled={healthCheckEnabled}
+        />
+      </Stack>
 
       <Divider />
     </Stack>
