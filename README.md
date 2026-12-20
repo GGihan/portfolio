@@ -10,7 +10,7 @@ Personal developer portfolio showcasing my projects, built with React, Mantine U
   <img src="./frontend/src/assets/images/portfolio_about.png" alt="About Section" width="90%" />
 </p>
 <p>
-  <img src="./frontend/src/assets/images/portfolio_project.png" alt="Project Section" width="90%" />
+  <img src="./frontend/src/assets/images/portfolio_project_dark.png" alt="Project Section" width="90%" />
 </p>
 <p>
   <img src="./frontend/src/assets/images/portfolio_carousel.png" alt="Image Carousel Modal" width="90%" />
