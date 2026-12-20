@@ -27,6 +27,7 @@ Personal developer portfolio showcasing my projects, built with React, Mantine U
 - **Smart backend status checks:** Pings project `/health` endpoints only after first user interaction and caches results in `sessionStorage`.
 - **Accessible media previews:** Project screenshots open in a full-size modal via keyboard-accessible carousel controls.
 - **Responsive layout:** Built to stay clean and readable across desktop and mobile.
+- **Dark mode toggle:** Adapted complete UI and styling to dark mode.
 
 ## Local Development
 
