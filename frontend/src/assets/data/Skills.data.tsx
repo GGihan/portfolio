@@ -1,6 +1,8 @@
 import type { IconType } from 'react-icons';
 import { FaLinkedin } from 'react-icons/fa6';
 import { SiGithub } from 'react-icons/si';
+import resume from '@/assets/data/Cihan_Isikli_resume_public.pdf';
+import { FileTextIcon } from 'lucide-react';
 
 export interface SkillCategory {
   name: string;
@@ -64,6 +66,12 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 ];
 
 export const SOCIAL_LINKS: SocialLink[] = [
+  {
+    name: 'Resume',
+    url: resume,
+    icon: FileTextIcon,
+    label: 'View Resume (opens in a new tab)',
+  },
   {
     name: 'GitHub',
     url: 'https://github.com/GGihan',
