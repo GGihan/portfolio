@@ -8,7 +8,7 @@ import {
   Title,
 } from '@mantine/core';
 import styles from './AboutSection.module.css';
-import testScreenshot from '@/assets/images/portrait.jpeg';
+import portrait from '@/assets/images/portrait.jpeg';
 import { SOCIAL_LINKS } from '@/assets/data/Skills.data';
 
 export default function AboutSection() {
@@ -49,7 +49,13 @@ export default function AboutSection() {
           gap="md"
           w={{ base: '100%', sm: 'auto' }}
         >
-          <Image src={testScreenshot} w={300} radius="lg" alt="Portrait" />
+          <Image
+            src={portrait}
+            w={300}
+            height={300}
+            radius="lg"
+            alt="Portrait"
+          />
 
           <nav aria-label="Social media links">
             <Group component="ul" gap="md" wrap="nowrap" justify="flex-end">

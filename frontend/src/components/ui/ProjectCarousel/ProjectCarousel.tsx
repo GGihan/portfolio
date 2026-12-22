@@ -58,6 +58,8 @@ export function ProjectCarousel({
                 src={src}
                 alt={`${title} screenshot ${index + 1}`}
                 fit="contain" // or "cover"
+                loading={index === 0 ? 'eager' : 'lazy'}
+                decoding="async"
                 style={{ aspectRatio: '16 / 9', width: '100%' }}
               />
             </UnstyledButton>
