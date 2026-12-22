@@ -82,7 +82,7 @@ export default function ProjectCard({
             rel="noopener noreferrer"
             variant="default"
             size="sm"
-            leftSection={<SiGithub size={16} />}
+            leftSection={<SiGithub size={16} aria-hidden="true" />}
           >
             GitHub
           </Button>
