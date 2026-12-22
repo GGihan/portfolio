@@ -14,12 +14,13 @@ import { SiGithub } from 'react-icons/si';
 import { ExternalLink } from 'lucide-react';
 import { ProjectCarousel } from '@/components/ui/ProjectCarousel/ProjectCarousel';
 import { ProjectStatusBadge } from '@/components/ui/ProjectStatusBadge/ProjectStatusBadge';
+import type { Picture } from 'vite-imagetools';
 
 interface ProjectCardProps {
   project: {
     title: string;
     description: string;
-    images: string[];
+    images: Picture[];
     techStack: string[];
     githubUrl: string;
     liveUrl: string;

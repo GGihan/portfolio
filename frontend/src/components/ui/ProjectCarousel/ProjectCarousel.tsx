@@ -1,11 +1,13 @@
 import styles from './ProjectCarousel.module.css';
 import { useState } from 'react';
 import { Carousel } from '@mantine/carousel';
-import { Image, Modal, UnstyledButton } from '@mantine/core';
+import { Modal, UnstyledButton } from '@mantine/core';
 import type { EmblaCarouselType } from 'embla-carousel';
+import { ResponsiveImage } from '@/components/wrapper/ResponsiveImage/ResponsiveImage';
+import type { Picture } from 'vite-imagetools';
 
 interface ProjectCarouselProps {
-  images: string[];
+  images: Picture[];
   title: string;
   classNameCarousel: string;
 }
@@ -46,27 +48,26 @@ export function ProjectCarousel({
         getEmblaApi={setInlineEmbla}
         onSlideChange={setActiveSlide}
       >
-        {images.map((src, index) => (
-          <Carousel.Slide key={src}>
+        {images.map((picture, index) => (
+          <Carousel.Slide key={picture.img.src}>
             <UnstyledButton
               onClick={() => handleOpen(index)}
               aria-label={`View ${title} screenshot ${index + 1} full size`}
               w="100%"
               style={{ display: 'block' }}
             >
-              <Image
-                src={src}
+              <ResponsiveImage
+                src={picture}
+                sizes="(min-width: 64em) 950px, 100vw"
                 alt={`${title} screenshot ${index + 1}`}
-                fit="contain" // or "cover"
-                loading={index === 0 ? 'eager' : 'lazy'}
-                decoding="async"
+                fit="contain"
                 style={{ aspectRatio: '16 / 9', width: '100%' }}
+                priority={index === 0}
               />
             </UnstyledButton>
           </Carousel.Slide>
         ))}
       </Carousel>
-
       {/* Lightbox modal carousel */}
       <Modal
         classNames={{ content: styles.modalContent }}
@@ -92,10 +93,11 @@ export function ProjectCarousel({
           emblaOptions={{ loop: true }}
           onSlideChange={setActiveSlide}
         >
-          {images.map((src, index) => (
-            <Carousel.Slide key={src}>
-              <Image
-                src={src}
+          {images.map((picture, index) => (
+            <Carousel.Slide key={picture.img.src}>
+              <ResponsiveImage
+                src={picture}
+                sizes="80vw"
                 alt={`${title} screenshot ${index + 1} enlarged`}
                 fit="contain"
                 mah="75vh"

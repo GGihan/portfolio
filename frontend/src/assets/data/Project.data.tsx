@@ -1,22 +1,22 @@
-import odinGramLoginImage from '@/assets/images/odin_gram_login_page.png';
-import odinGramHomeImage from '@/assets/images/odin_gram_home_page.png';
-import odinGramNotificationImage from '@/assets/images/odin_gram_notification_page.png';
-import odinGramProfileImage from '@/assets/images/odin_gram_profile_page.png';
-import odinGramProfileMobileImage from '@/assets/images/odin_gram_profile_page_mobile.png';
+import odinGramLoginImage from '@/assets/images/odin_gram_login_page.png?responsive';
+import odinGramHomeImage from '@/assets/images/odin_gram_home_page.png?responsive';
+import odinGramNotificationImage from '@/assets/images/odin_gram_notification_page.png?responsive';
+import odinGramProfileImage from '@/assets/images/odin_gram_profile_page.png?responsive';
+import odinGramProfileMobileImage from '@/assets/images/odin_gram_profile_page_mobile.png?responsive';
 
-import messagingAppChatImage from '@/assets/images/messaging-app_chat.png';
-import messagingAppFriendsImage from '@/assets/images/messaging-app_friends.png';
-import messagingAppAddMembersImage from '@/assets/images/messaging-app_add_members.png';
-import messagingAppProfileImage from '@/assets/images/messaging-app_profile.png';
-import messagingAppChatListMobileImage from '@/assets/images/messaging-app_chat_list_mobile.png';
+import messagingAppChatImage from '@/assets/images/messaging-app_chat.png?responsive';
+import messagingAppFriendsImage from '@/assets/images/messaging-app_friends.png?responsive';
+import messagingAppAddMembersImage from '@/assets/images/messaging-app_add_members.png?responsive';
+import messagingAppProfileImage from '@/assets/images/messaging-app_profile.png?responsive';
+import messagingAppChatListMobileImage from '@/assets/images/messaging-app_chat_list_mobile.png?responsive';
 
-import whereIsWaldoHomeImage from '@/assets/images/where-is-waldo_home.png';
-import whereIsWaldoImageImage from '@/assets/images/where-is-waldo_image.png';
-// import whereIsWaldoIntroImage from '@/assets/images/where-is-waldo_intro.png';
-import whereIsWaldoOverviewImage from '@/assets/images/where-is-waldo_overview.png';
-// import whereIsWaldoScoreImage from '@/assets/images/where-is-waldo_score.png';
-import whereIsWaldoSelectionImage from '@/assets/images/where-is-waldo_selection.png';
-import whereIsWaldoSelectionMobileImage from '@/assets/images/where-is-waldo_selection_mobile.png';
+import whereIsWaldoHomeImage from '@/assets/images/where-is-waldo_home.png?responsive';
+import whereIsWaldoImageImage from '@/assets/images/where-is-waldo_image.png?responsive';
+// import whereIsWaldoIntroImage from '@/assets/images/where-is-waldo_intro.png?responsive';
+import whereIsWaldoOverviewImage from '@/assets/images/where-is-waldo_overview.png?responsive';
+// import whereIsWaldoScoreImage from '@/assets/images/where-is-waldo_score.png?responsive';
+import whereIsWaldoSelectionImage from '@/assets/images/where-is-waldo_selection.png?responsive';
+import whereIsWaldoSelectionMobileImage from '@/assets/images/where-is-waldo_selection_mobile.png?responsive';
 
 export const PROJECTS = [
   {

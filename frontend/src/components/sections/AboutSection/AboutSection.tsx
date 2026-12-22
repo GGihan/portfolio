@@ -1,15 +1,8 @@
-import {
-  ActionIcon,
-  Flex,
-  Group,
-  Image,
-  Stack,
-  Text,
-  Title,
-} from '@mantine/core';
+import { ActionIcon, Flex, Group, Stack, Text, Title } from '@mantine/core';
 import styles from './AboutSection.module.css';
-import portrait from '@/assets/images/portrait.jpeg';
+import portrait from '@/assets/images/portrait.jpeg?responsive';
 import { SOCIAL_LINKS } from '@/assets/data/Skills.data';
+import { ResponsiveImage } from '@/components/wrapper/ResponsiveImage/ResponsiveImage';
 
 export default function AboutSection() {
   return (
@@ -49,12 +42,14 @@ export default function AboutSection() {
           gap="md"
           w={{ base: '100%', sm: 'auto' }}
         >
-          <Image
+          <ResponsiveImage
             src={portrait}
+            sizes="300px"
             w={300}
-            height={300}
+            h={300}
             radius="lg"
             alt="Portrait"
+            priority
           />
 
           <nav aria-label="Social media links">
